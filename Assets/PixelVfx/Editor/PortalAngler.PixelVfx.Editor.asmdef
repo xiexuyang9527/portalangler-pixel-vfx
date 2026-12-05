@@ -1,0 +1,6 @@
+{
+    "name": "PortalAngler.PixelVfx.Editor",
+    "rootNamespace": "PortalAngler.PixelVfx.Editor",
+    "references": ["PortalAngler.PixelVfx"],
+    "includePlatforms": ["Editor"]
+}
